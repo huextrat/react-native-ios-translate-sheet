@@ -14,7 +14,7 @@ PODS:
   - hermes-engine (260318099.0.9):
     - hermes-engine/Pre-built (= 260318099.0.9)
   - hermes-engine/Pre-built (260318099.0.9)
-  - IOSTranslateSheet (1.5.1):
+  - IOSTranslateSheet (1.6.0):
     - hermes-engine
     - RCTRequired
     - RCTTypeSafety
@@ -2296,7 +2296,7 @@ SPEC CHECKSUMS:
   fmt: ba0886e864ebb21d14c98b2e12e164b8002f5b93
   glog: 3cf7cb46f743c4bc758ae3e6d9c15bd1b4cfd6d4
   hermes-engine: 319297c29f3f1ae72ab9c015de2a23b212be4cc2
-  IOSTranslateSheet: 0ab8afc32a33289104b240c88250da27a41d8414
+  IOSTranslateSheet: b0add886cf9c2019959e6205624d68da5bc7f744
   RCT-Folly: 82921e585c0400eda46fac1068297aa9dfb035e4
   RCTDeprecation: 962d9c091b971b897a2fce6952a0f2402ee2f7ec
   RCTRequired: b470ddbc0b75c79c51a66393569c09c67d43a1b9
@@ -2379,4 +2379,4 @@ SPEC CHECKSUMS:
 
 PODFILE CHECKSUM: 281bc1eccbcc4ab722756247e60ce5bce15f4901
 
-COCOAPODS: 1.15.2
+COCOAPODS: 1.17.0
