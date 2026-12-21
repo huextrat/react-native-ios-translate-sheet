@@ -1,5 +1,11 @@
 # Changelog
 
+# [1.6.0](https://github.com/huextrat/react-native-ios-translate-sheet/compare/v1.5.1...v1.6.0) (2026-12-21)
+
+### Features
+
+* **ios:** support Swift Package Manager ([#468](https://github.com/huextrat/react-native-ios-translate-sheet/issues/468)) ([2c4c474](https://github.com/huextrat/react-native-ios-translate-sheet/commit/2c4c474b97921504d66c706a823a6b45db71f8b2))
+
 ## [1.5.1](https://github.com/huextrat/react-native-ios-translate-sheet/compare/v1.5.0...v1.5.1) (2026-09-07)
 
 
