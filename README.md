@@ -49,6 +49,10 @@ Then, install the native dependencies:
 cd ios && pod install
 ```
 
+### iOS: CocoaPods or Swift Package Manager
+
+The library ships both a podspec and a `Package.swift`, so it works with CocoaPods and with React Native's Swift Package Manager integration (`npx react-native spm`, React Native 0.87+, New Architecture only). With SwiftPM, no extra step is needed: the autolinker picks the package up on its own.
+
 ## Usage
 
 1. First, wrap your app (or the part where you want to use the translation sheet) with the `IOSTranslateSheetProvider`:

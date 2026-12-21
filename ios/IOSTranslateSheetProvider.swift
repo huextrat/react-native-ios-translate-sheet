@@ -1,6 +1,5 @@
-import UIKit
-import React
 import SwiftUI
+import UIKit
 
 extension UIView {
     func pinEdges(to view: UIView) {
@@ -14,9 +13,14 @@ extension UIView {
     }
 }
 
-public typealias RCTBubblingEventBlock = @convention(block) (_ body: [AnyHashable: Any]?) -> Void
-
-@objc public class IOSTranslateSheetProvider: UIView {
+// This file does not import React so that Swift Package Manager can build it in
+// its own Swift target (see Package.swift). Events are plain closures and the
+// React-specific glue lives in IOSTranslateSheetView.mm / IOSTranslateSheetViewManager.mm.
+// The explicit Objective-C name keeps the class name stable whatever the Swift
+// module is called (IOSTranslateSheet with CocoaPods, IOSTranslateSheetSwift with
+// SwiftPM), which the hand-written declaration in IOSTranslateSheetView.mm relies on.
+@objc(IOSTranslateSheetProvider)
+public class IOSTranslateSheetProvider: UIView {
     private var props = Props()
     private var hostingController: UIHostingController<IOSTranslateSheet>?
     
@@ -51,7 +55,7 @@ public typealias RCTBubblingEventBlock = @convention(block) (_ body: [AnyHashabl
         }
     }
 
-    @objc public var onHide: RCTBubblingEventBlock? {
+    @objc public var onHide: (([String: Any]) -> Void)? {
         didSet {
             props.onHide = { [weak self] in
                 self?.onHide?([:])
@@ -59,7 +63,7 @@ public typealias RCTBubblingEventBlock = @convention(block) (_ body: [AnyHashabl
         }
     }
 
-    @objc public var onReplacementAction: RCTBubblingEventBlock? {
+    @objc public var onReplacementAction: (([String: Any]) -> Void)? {
         didSet {
             props.onReplacementAction = { [weak self] text in
                 self?.onReplacementAction?(["text": text])
@@ -67,6 +71,10 @@ public typealias RCTBubblingEventBlock = @convention(block) (_ body: [AnyHashabl
         }
     }
     
+    /// Called once with the SwiftUI hosting controller, so the React side can
+    /// attach it to the closest parent view controller.
+    @objc public var onHostingControllerCreated: ((UIViewController) -> Void)?
+
     public override func layoutSubviews() {
         super.layoutSubviews()
         setupView()
@@ -87,7 +95,7 @@ public typealias RCTBubblingEventBlock = @convention(block) (_ body: [AnyHashabl
             hostingController.view.isHidden = !isPresented            
             addSubview(hostingController.view)
             hostingController.view.pinEdges(to: self)
-            reactAddController(toClosestParent: hostingController)
+            onHostingControllerCreated?(hostingController)
         }
     }
 }

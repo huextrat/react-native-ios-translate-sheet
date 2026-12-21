@@ -9,6 +9,8 @@
 #import "RCTFabricComponentsPlugins.h"
 #endif
 
+#import <React/UIView+React.h>
+
 #if __has_include("IOSTranslateSheet/IOSTranslateSheet-Swift.h")
 #import "IOSTranslateSheet/IOSTranslateSheet-Swift.h"
 #else
@@ -25,6 +27,10 @@ RCT_EXPORT_MODULE(IOSTranslateSheetView)
 - (UIView *)view
 {
     IOSTranslateSheetProvider *view = [[IOSTranslateSheetProvider alloc] init];
+    __weak IOSTranslateSheetProvider *weakView = view;
+    view.onHostingControllerCreated = ^(UIViewController *controller) {
+        [weakView reactAddControllerToClosestParent:controller];
+    };
     return view;
 }
 
