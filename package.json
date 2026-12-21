@@ -14,6 +14,7 @@
     "ios",
     "cpp",
     "*.podspec",
+    "Package.swift",
     "react-native.config.js",
     "!ios/build",
     "!android/build",
@@ -97,6 +98,9 @@
       "typescript",
       "codegen"
     ]
+  },
+  "swiftpmConfig": {
+    "name": "IOSTranslateSheet"
   },
   "codegenConfig": {
     "name": "RNIOSTranslateSheetViewSpec",
