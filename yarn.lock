@@ -75,30 +75,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/core@npm:7.29.20":
-  version: 7.29.20
-  resolution: "@babel/core@npm:7.29.20"
-  dependencies:
-    "@babel/code-frame": "npm:^7.29.20"
-    "@babel/generator": "npm:^7.29.20"
-    "@babel/helper-compilation-targets": "npm:^7.29.17"
-    "@babel/helper-module-transforms": "npm:^7.29.20"
-    "@babel/helpers": "npm:^7.29.20"
-    "@babel/parser": "npm:^7.29.20"
-    "@babel/template": "npm:^7.29.17"
-    "@babel/traverse": "npm:^7.29.20"
-    "@babel/types": "npm:^7.29.20"
-    "@jridgewell/remapping": "npm:^2.3.5"
-    convert-source-map: "npm:^2.0.0"
-    debug: "npm:^4.1.0"
-    gensync: "npm:^1.0.0-beta.2"
-    json5: "npm:^2.2.3"
-    semver: "npm:^6.3.1"
-  checksum: 10c0/0bf7075b0bc2e44089f1108ef7648fea732c3056bde2638252998e978f686a0a440b3f78ba8cd3c62df94777acf8809533510099df5af9614b9de3b1660cb47c
-  languageName: node
-  linkType: hard
-
-"@babel/core@npm:^7.25.2, @babel/core@npm:^7.29.7":
+"@babel/core@npm:7.29.21, @babel/core@npm:^7.25.2, @babel/core@npm:^7.29.7":
   version: 7.29.21
   resolution: "@babel/core@npm:7.29.21"
   dependencies:
@@ -7724,7 +7701,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "react-native-ios-translate-sheet-example@workspace:example"
   dependencies:
-    "@babel/core": "npm:7.29.20"
+    "@babel/core": "npm:7.29.21"
     "@babel/preset-env": "npm:7.29.20"
     "@babel/runtime": "npm:7.29.20"
     "@react-native-community/cli": "npm:21.1.2"
