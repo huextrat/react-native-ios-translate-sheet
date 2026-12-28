@@ -57,7 +57,7 @@
     "provenance": true
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@commitlint/config-conventional": "21.3.0",
     "@react-native-community/cli": "21.1.2",
     "@react-native/community-cli-plugin": "0.89.1",
